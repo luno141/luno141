@@ -19,7 +19,7 @@
     <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/487.png" width="110" style="opacity:0.13;" />
   </a>
 
-  <a href="https://bulbapedia.bulbagarden.net/wiki/Dragapult_(Pokémon)" target="_blank">
+  <a href="https://bulbapedia.bulbagarden.net/wiki/Tinkaton_(Pokémon)" target="_blank">
     <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/887.png" width="105" style="opacity:0.12;" />
   </a>
 
