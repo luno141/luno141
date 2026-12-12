@@ -20,7 +20,7 @@
   </a>
 
   <a href="https://bulbapedia.bulbagarden.net/wiki/Tinkaton_(Pokémon)" target="_blank">
-    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/887.png" width="105" style="opacity:0.12;" />
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/959.png" width="105" style="opacity:0.12;" />
   </a>
 
   <a href="https://bulbapedia.bulbagarden.net/wiki/Mimikyu_(Pokémon)" target="_blank">
